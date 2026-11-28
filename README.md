@@ -15,19 +15,19 @@ A 10-tab Google Sheets QA operations playbook built for customer support teams. 
 
 ## The Artifact
 
-![Quality Evaluation Rubric Scorecard](https://github.com/miguelcruz-cs/Quality-Evaluation-Rubric/blob/main/quality-evaluation-rubric.png?raw=true)
+![Quality Evaluation Rubric Scorecard](quality-evaluation-rubric.png)
 
 ---
 
 ## Scoring Dimensions
 
-| Dimension | Weight | Scale | Channel |
-|---|---|---|---|
-| Greeting / Opening | 0.50 | 7% | Email, Chat, Voice |
-| Accuracy | 1.75 | 26% | Email, Chat, Voice |
-| Efficiency | 1.50 | 22% | Email, Chat, Voice |
-| Empathy & Tone | 1.50 | 22% | Email, Chat, Voice |
-| Categorization | 1.00 | 15% | Email, Chat, Voice |
+| Dimension | Weight | Share of score | Scoring | Channel |
+|---|---|---|---|---|
+| Greeting / Opening | 0.50 | 7% | 1–4 anchors | Email, Chat, Voice |
+| Accuracy | 1.75 | 26% | 1–4 anchors | Email, Chat, Voice |
+| Efficiency | 1.50 | 22% | 1–4 anchors | Email, Chat, Voice |
+| Empathy & Tone | 1.50 | 22% | 1–4 anchors | Email, Chat, Voice |
+| Categorization | 1.00 | 15% | 1–4 anchors | Email, Chat, Voice |
 | Process Adherence | 0.25 | 4% | Pass/Fail | Email, Chat, Voice |
 | Documentation Quality | 0.25 | 4% | Pass/Fail | Email, Chat, Voice |
 

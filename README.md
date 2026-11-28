@@ -71,4 +71,8 @@ Google Sheets · CleanShot X · ElevenLabs · GitHub Pages · Claude · Perplexi
 
 ---
 
-*Miguel Cruz · [mpascualcruz.com](https://mpascualcruz.com) · May 2026*
+## About
+
+**Miguel Cruz** · Product Support · QA · Enablement · Montreal, QC
+
+[mpascualcruz.com](https://mpascualcruz.com) · [LinkedIn](https://www.linkedin.com/in/mpascualcruz/) · [GitHub](https://github.com/miguelcruz-cs)
